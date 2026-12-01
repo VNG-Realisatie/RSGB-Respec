@@ -1,6 +1,6 @@
 # Bijlagen
 
-# Bijlage 1: Design decisions bij het actualiseren.
+## Bijlage 1: Design decisions bij het actualiseren.
 
 | Datum     | Issue-nummer   |  Samenvatting beslissing    | 
 | --------- | -------------- | --------------------------- | 
@@ -23,8 +23,20 @@
 
 Nog te completeren n.a.v. verwerkte issues. 
 
+## Bijlage 2 : Toegestane waarden Referentielijsten
 
-# Bijlage 2: Relatie tot GFO Basisgegevens (Obsoleet. Zal verwijderd worden)
+Voor die referentielijsten die niet door een externe partij worden beheerd worden hier de toegestane waarden opgenomen. 
+
+### Referentielijst ANDERE IDENTIFICATIE
+
+| Naam Identificatie      | Naam Register         | Datum ingang tabelregel | Datum einde tabelregel | 
+| ----------------------- | --------------------- | ----------------------- | ---------------------- |
+
+
+
+
+
+## Bijlage 2: Relatie tot GFO Basisgegevens (Obsoleet. Zal verwijderd worden)
 
 **Samenvatting:**  
 Vergelijking tussen RSGB en GFO‑BG. Veel objecttypen zijn herzien, vervallen of uitgebreid. Tabellen tonen per gegevensgroep hoe deze in het RSGB zijn opgenomen.
