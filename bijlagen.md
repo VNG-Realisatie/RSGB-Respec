@@ -4,20 +4,21 @@
 
 | Datum     | Issue-nummer   |  Samenvatting beslissing    | 
 | --------- | -------------- | --------------------------- | 
-| 22-09-2026 | [#6](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/6) | Element  "69.10 Gemeente waar de PK zich bevindt" wordt niet opgenomen in het RSGB. |
-| 01-10-2026 | [#75](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/75) | Referentielijst NATIONALITEIT is nu gemodelleerd conform landelijke tabel 32 (LO-BRP) | 
-| 27-10-2026 | [#29](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/29) | Element 88.20 "Omschrijving verdrag" wordt niet opgenomen in de het RSGB | 
-| 27-10-2026 | [#30](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/30) | Indicatie Blokkering wordt uit het RSGB verwijderd en datum ingang blokkering PL wordt niet opgenomen in het RSGB.  |
-| 27-10-2026 | [#33](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/33) | Buitenlandse nationaliteit als attribuutsoort vervallen. De gegevensgroep Nationaliteit kan een buitenlandse nationaliteit betreffen |
-| 27-10-2026 | [#70](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/70) | Tagged value Brondocument verwijderd. | 
-| 27-10-2026 | [ #1](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/1)  | Gegevens over Brondocumenten zijn nu opgenomen als gegevensgroep waar dat relevant is|
-| 10-11-2026 | [#54](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/54) | Verwijzing is niet opgenomen in het RSGB |
+| 22-09-2026 | [#6](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/6)     | Element  "69.10 Gemeente waar de PK zich bevindt" wordt niet opgenomen in het RSGB. |
+| 01-10-2026 | [#75](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/75)   | Referentielijst NATIONALITEIT is nu gemodelleerd conform landelijke tabel 32 (LO-BRP) | 
+| 27-10-2026 | [#29](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/29)   | Element 88.20 "Omschrijving verdrag" wordt niet opgenomen in de het RSGB | 
+| 27-10-2026 | [#30](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/30)   | Indicatie Blokkering wordt uit het RSGB verwijderd en datum ingang blokkering PL wordt niet opgenomen in het RSGB.  |
+| 27-10-2026 | [#33](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/33)   | Buitenlandse nationaliteit als attribuutsoort vervallen. De gegevensgroep Nationaliteit kan een buitenlandse nationaliteit betreffen |
+| 27-10-2026 | [#70](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/70)   | Tagged value Brondocument verwijderd. | 
+| 27-10-2026 | [ #1](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/1)    | Gegevens over Brondocumenten zijn nu opgenomen als gegevensgroep waar dat relevant is|
+| 10-11-2026 | [#54](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/54)   | Verwijzing is niet opgenomen in het RSGB |
 | 12-11-2026 | [#110](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/110) | Objecttype HUISHOUDEN wordt uit het RSGB verwijderd. |
-| 12-11-2026 | [#53](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/53) | Attribuutsoorten m.b.t. kiesrecht zijn verwijderd uit het RSGB. |
+| 12-11-2026 | [#53](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/53)   | Attribuutsoorten m.b.t. kiesrecht zijn verwijderd uit het RSGB. |
 | 26-11-2026 | [#143](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/143) | Kardinaliteit geslachtsaanduiding aangepast + TV Regel toegeveoegd | 
 | 26-11-2026 | [#144](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/144) | Kardinaliteit (Statutaire) naam gewijzigd _ TV Regel toegeveoegd |
-| 26-11-2026 | [#55](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/55) | Tijdelijk verblijfsadres in Nederlandopgenomen voor de niet-ingezetene | 
-| 26-11-2026 | [#128](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/128 | Relatie tussen Subject en Woonplaats verplaatst naar gegevensgroeptype Postadres en hernoemd |
+| 26-11-2026 | [#55](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/55)   | Tijdelijk verblijfsadres in Nederlandopgenomen voor de niet-ingezetene | 
+| 26-11-2026 | [#128](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/128) | Relatie tussen Subject en Woonplaats verplaatst naar gegevensgroeptype Postadres en hernoemd |
+| 01-12-2026 | [#108](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/108) | Verblijfstitel verplaatst naar Ingeschreven persoon en herontworpen naar gegevensgroep met referentielijst |
 
 Nog te completeren n.a.v. verwerkte issues. 
 
