@@ -20,6 +20,7 @@
 | 26-11-2026 | [#55](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/55)   | Tijdelijk verblijfsadres in Nederlandopgenomen voor de niet-ingezetene | 
 | 26-11-2026 | [#128](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/128) | Relatie tussen Subject en Woonplaats verplaatst naar gegevensgroeptype Postadres en hernoemd |
 | 01-12-2026 | [#108](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/108) | Verblijfstitel verplaatst naar Ingeschreven persoon en herontworpen naar gegevensgroep met referentielijst |
+| 01-12-2026 | [#42](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/42)   | Academische titel is verwijderd | 
 
 Nog te completeren n.a.v. verwerkte issues. 
 
