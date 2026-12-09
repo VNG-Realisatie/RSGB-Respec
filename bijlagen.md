@@ -21,6 +21,7 @@
 | 26-11-2026 | [#128](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/128) | Relatie tussen Subject en Woonplaats verplaatst naar gegevensgroeptype Postadres en hernoemd |
 | 01-12-2026 | [#108](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/108) | Verblijfstitel verplaatst naar Ingeschreven persoon en herontworpen naar gegevensgroep met referentielijst |
 | 01-12-2026 | [#42](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/42)   | Academische titel is verwijderd | 
+| 09-12-2026 | [#163](https://github.com/VNG-Realisatie/Actualisering-RSGB/issues/163) | Correspondentieadres buitenland toegevoegd | 
 
 Nog te completeren n.a.v. verwerkte issues. 
 
