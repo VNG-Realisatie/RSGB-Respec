@@ -6,7 +6,7 @@ Versie 1.0 van het RSGB is medio 2007 gepubliceerd door het toenmalige EGEM, als
 
 Het RSGB ondersteunt gemeenten bij het stroomlijnen van hun gegevenshuishouding en van de processen voor beheer en gebruik van basisgegevens. Het vormt bovendien de basis voor standaarden voor gegevensuitwisseling, zodat gemeenten een samenhangende informatievoorziening kunnen inrichten.
 
-Dit document beschrijft de volgende versie van het RSGB. Eerder is een initiatief gestart om tot een nieuwe versie te komen, maar dat heeft nooit tot vaststelling geleid. Die versie werd informeel aangeduid als versie 3.02. Om verwarring te voorkomen heeft de versie die nu tot stand komt het nummer 3.1 gekregen.
+Dit document beschrijft de volgende versie van het RSGB. Eerder is een initiatief gestart om tot een nieuwe versie te komen, maar dat heeft nooit tot vaststelling geleid. Die versie werd informeel aangeduid als versie 3.02. Om verwarring te voorkomen heeft de versie die nu tot stand komt het nummer 4.0 gekregen.
 
 ## Beheer (Nieuw in concept)
 Het beheer van het RSGB ligt bij VNG-Realisatie. Commentaar op deze versie en wijzigingsverzoeken worden meegenomen in de reguliere beheerprocedure van het RSGB. Iedere belangstellende kan een wijzigingsverzoek indienen. Wijzigingsverzoeken worden beoordeeld door specialisten van VNG Realisatie en ter advisering voorgelegd aan werkgroepen met een publiek-private samenstelling. Voor vragen, suggesties of opmerkingen kunt u contact opnemen via [contactpunt / link naar de GitHub-repository].
